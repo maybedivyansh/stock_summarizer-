@@ -1,0 +1,31 @@
+# Local Environment
+.env
+.env.local
+.DS_Store
+
+# Virtual Environment
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Node Modules
+node_modules/
+.next/
+
+# Logs and Caches
+*.log
+backend/server.log
+test_out.json
+test_out_final.json
+scratch/
+
+# Backend Audios Cache
+backend/static/audio/*.mp3
+backend/static/audio/*.txt
+
+# Frontend build
+frontend/out/
+frontend/build/
+.npm-cache/
+.home/
